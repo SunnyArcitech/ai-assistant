@@ -1,0 +1,19 @@
+# Web framework
+fastapi>=0.115
+uvicorn[standard]>=0.34
+sse-starlette>=2.1
+
+# LangGraph / LangChain (v1 line — latest)
+langgraph>=1.0
+langchain>=1.0
+langchain-openai>=1.0
+langchain-mcp-adapters>=0.1.9
+
+# Postgres checkpointer
+langgraph-checkpoint-postgres>=2.0
+psycopg[binary]>=3.2
+psycopg-pool>=3.2
+
+# Config
+pydantic>=2.9
+pydantic-settings>=2.6
